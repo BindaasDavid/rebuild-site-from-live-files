@@ -1,0 +1,7 @@
+node_modules/
+live/
+dist/
+.env
+.env.*
+*.log
+.DS_Store

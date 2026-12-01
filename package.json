@@ -1,0 +1,15 @@
+{
+  "name": "rebuild-site-from-live-files",
+  "version": "1.0.0",
+  "description": "Notes and two small scripts for rebuilding a static site from its deployed files when the source code is gone.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mirror": "node scripts/mirror.mjs",
+    "compare": "node scripts/compare.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
